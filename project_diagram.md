@@ -29,7 +29,7 @@ graph LR
     FILE3_GEN[📝 File3 Generado<br/>Si no existe]
 
     %% Final Output
-    FINAL_DOC[📋 Documento Final<br/>Requerimientos Actualizados<br/>Con [NEW] tags]
+    FINAL_DOC[📋 Documento Final<br/>Requerimientos Actualizados<br/>Marcados como NEW]
 
     %% Connections - Input Phase
     File1 --> FILE_LOADER
